@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bobcampbell530-sys.github.io/phantom-release-index/sitemap.xml
